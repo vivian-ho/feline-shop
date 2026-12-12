@@ -1,5 +1,7 @@
 # Vercel Shop
 
+ Started with a Vercel template, now open for contributions
+
 Agent-ready commerce, powered by Shopify, Next, and Eve. Shopify owns commerce through the framework-agnostic Hydrogen SDK, Next.js owns the app, and Eve owns the agent; [AGENTS.md](AGENTS.md) defines each owner's boundaries.
 
 See [vercel.shop](https://vercel.shop) for full documentation.
