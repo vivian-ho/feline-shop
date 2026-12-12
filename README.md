@@ -1,4 +1,4 @@
-# Vercel Shop
+# Feline Shop
 
  Started with a Vercel template, now open for contributions
 
